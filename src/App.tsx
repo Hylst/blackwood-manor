@@ -31,7 +31,7 @@ const ROOMS: Room[] = [
   { id: 'attic', name: "Le Grenier", x: 3, y: 0, w: 2, h: 1, activity: 92,
     description: "Des poussières dansent dans les rais de lune. Un rocking chair bouge tout seul. Des murmures glissent entre les poutres apparentes. Un enfant joue avec des balles de laine pourpre.",
     icon: '🕯️', temperature: '-4°C', emf: '9.7 mG', dangerLevel: 'Classe IV',
-    bgImage: '/images/attic-scene.jpg', particleType: 'dust', lighting: 'moonlight',
+    bgImage: './images/attic-scene.jpg', particleType: 'dust', lighting: 'moonlight',
     ghosts: [
       { name: 'La Veuve en Blanc', story: "Elle attend son mari, perdu en mer en 1897. Ses larmes laissent des traces de sel sur les planchers.", color: '#bfe3ff' },
       { name: 'Le Petit Thomas', story: "Des rires d'enfant résonnent. Une petite empreinte apparaît sur la fenêtre.", color: '#ffd6e8' },
@@ -39,37 +39,37 @@ const ROOMS: Room[] = [
   { id: 'master', name: "La Chambre Maîtresse", x: 2, y: 1, w: 2, h: 1, activity: 78,
     description: "Le lit à baldaquin est parfaitement fait, mais les draps sont glacials. Une boîte à musique s'ouvre seule à 3h du matin. Le portrait en face du lit vous suit.",
     icon: '🛏️', temperature: '-2°C', emf: '7.2 mG', dangerLevel: 'Classe III',
-    bgImage: '/images/ghost-portrait.jpg', particleType: 'fire', lighting: 'candles',
+    bgImage: './images/ghost-portrait.jpg', particleType: 'fire', lighting: 'candles',
     ghosts: [ { name: 'Lord Ashcroft', story: "Empoisonné par sa troisième épouse. Il fixe depuis le tableau à huile, ses yeux suivant vos moindres mouvements.", color: '#c9b8ff' } ]},
   { id: 'nursery', name: "La Chambre d'Enfant", x: 4, y: 1, w: 1, h: 1, activity: 65,
     description: "Des toiles d'araignées pendent d'un berceau. Une poupée de porcelaine tourne la tête. Les jouets bougent la nuit.",
     icon: '🧸', temperature: '-1°C', emf: '5.8 mG', dangerLevel: 'Classe III',
-    bgImage: '/images/mirror-ghost.jpg', particleType: 'dust', lighting: 'moonlight',
+    bgImage: './images/mirror-ghost.jpg', particleType: 'dust', lighting: 'moonlight',
     ghosts: [ { name: "La Fille du Fabricant", story: "Son père faisait des poupées avec de vrais cheveux. Maintenant, les yeux des poupées suivent les visiteurs.", color: '#ffc9c9' } ]},
   { id: 'hallway', name: 'Le Grand Couloir', x: 0, y: 1, w: 2, h: 1, activity: 55,
     description: "Le couloir craque à chaque pas. Des chandelles vacillent sans vent. Des traces humides apparaissent sur le parquet.",
     icon: '🚪', temperature: '+1°C', emf: '4.3 mG', dangerLevel: 'Classe II',
-    bgImage: '/images/crypt-door.jpg', particleType: 'dust', lighting: 'candles',
+    bgImage: './images/crypt-door.jpg', particleType: 'dust', lighting: 'candles',
     ghosts: [ { name: 'Le Majordome', story: "Il redresse les tableaux à 2h du matin, quarante ans après son décès. Vous entendez ses pas derrière vous.", color: '#d9d9d9' } ]},
   { id: 'library', name: 'La Bibliothèque', x: 0, y: 2, w: 2, h: 1, activity: 71,
     description: "Les pages tournent seules. Un grimoire ancien s'ouvre sur un sortilège interdit. Un courant d'air glacé suinte d'un mur secret.",
     icon: '📚', temperature: '-3°C', emf: '6.5 mG', dangerLevel: 'Classe III',
-    bgImage: '/images/spooky-library.jpg', particleType: 'books', lighting: 'candles',
+    bgImage: './images/spooky-library.jpg', particleType: 'books', lighting: 'candles',
     ghosts: [ { name: 'Professeur Darkwood', story: "Il s'est enterré dans l'occultisme. Ses notes avertissent de « celui qui répond ». Le grimoire tourne ses propres pages.", color: '#b0ffd6' } ]},
   { id: 'dining', name: 'La Salle à Manger', x: 2, y: 2, w: 2, h: 1, activity: 84,
     description: "Table dressée pour douze depuis un siècle. La vaisselle vibre. Les assiettes tournent. Des couverts se lèvent et tombent.",
     icon: '🍽️', temperature: '-5°C', emf: '8.4 mG', dangerLevel: 'Classe IV',
-    bgImage: '/images/dining-haunt.jpg', particleType: 'fire', lighting: 'candles',
+    bgImage: './images/dining-haunt.jpg', particleType: 'fire', lighting: 'candles',
     ghosts: [ { name: 'Les Invités Affamés', story: "Douze convives empoisonnés à Noël 1889. Ils attendent toujours leur dessert, qui n'arrivera jamais.", color: '#ffe0a8' } ]},
   { id: 'kitchen', name: 'La Cuisine', x: 4, y: 2, w: 1, h: 1, activity: 48,
     description: "Des casseroles rouillées pendent. L'odeur de pain brûlé persiste. Les couteaux vibrent sur le billot ensanglanté.",
     icon: '🔪', temperature: '0°C', emf: '3.1 mG', dangerLevel: 'Classe II',
-    bgImage: '/images/haunted-bg.jpg', particleType: 'blood', lighting: 'dim',
+    bgImage: './images/haunted-bg.jpg', particleType: 'blood', lighting: 'dim',
     ghosts: [ { name: 'Marguerite la Cuisinière', story: "Elle jurait que la maison l'avait poussée. Le livre de recettes garde son secret.", color: '#ffb380' } ]},
   { id: 'basement', name: 'La Cave', x: 1, y: 3, w: 3, h: 1, activity: 98,
     description: "Les marches craquent dangereusement. Quelque chose dégoutte du plafond. Des chaînes pendent aux crochets de fer. Vous êtes observé.",
     icon: '⛓️', temperature: '-8°C', emf: '9.9 mG', dangerLevel: 'CLASSE V ⛧',
-    bgImage: '/images/cellar-dark.jpg', particleType: 'chains', lighting: 'dark',
+    bgImage: './images/cellar-dark.jpg', particleType: 'chains', lighting: 'dark',
     ghosts: [
       { name: 'La Chose dans le Coin', story: "Elle n'a pas de nom. Ne la regardez pas directement. Elle vous voit quand même.", color: '#8a2be2' },
       { name: 'La Voix qui Murmure', story: "Elle connaît votre nom. Elle l'a toujours connu. Elle chuchote vos secrets.", color: '#ff3333' },
@@ -946,6 +946,8 @@ export default function App() {
               <p className="text-stone-600 italic mt-0.5 text-[10px] md:text-xs font-ui">✦ Dossier n° 1847-∞ · Fondé en 1847 · N'y entrez pas après minuit ✦</p>
             </div>
             <button onClick={toggleMute}
+              aria-label={isMuted ? 'Activer le son' : 'Couper le son'}
+              aria-pressed={isMuted}
               className="absolute right-2 top-1 w-9 h-9 rounded-full bg-black/60 border border-stone-800 flex items-center justify-center text-stone-500 hover:text-red-400 hover:border-red-900 transition-all"
               title={isMuted ? 'Activer' : 'Couper'}>
               {isMuted ? '🔇' : '🔊'}
