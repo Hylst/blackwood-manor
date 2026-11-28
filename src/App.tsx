@@ -646,8 +646,15 @@ function FloorMap({
         const isActive = activeId === room.id;
         const intensity = room.activity / 100;
         return (
-          <div key={room.id} onClick={() => onSelect(room.id)} onMouseEnter={() => onHover?.(room.id)}
-            className={`room-tile room-card absolute rounded-lg border-2 overflow-hidden group ${isActive ? 'active-room border-red-500' : 'border-stone-700/50 hover:border-red-800'}`}
+          <div key={room.id} role="button" tabIndex={0} aria-label={`${room.name}, activité ${room.activity}%`}
+            onClick={() => onSelect(room.id)} onMouseEnter={() => onHover?.(room.id)}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                onSelect(room.id);
+              }
+            }}
+            className={`room-tile room-card absolute rounded-lg border-2 overflow-hidden group cursor-pointer ${isActive ? 'active-room border-red-500' : 'border-stone-700/50 hover:border-red-800'}`}
             style={{
               left, top, width: w, height: h,
               background: '#050204',
