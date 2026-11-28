@@ -801,8 +801,8 @@ function Onboarding({ onComplete, onStart }: { onComplete: () => void; onStart: 
           <div className="text-7xl mb-4" style={{ filter: `drop-shadow(0 0 40px ${current.accent})` }}>{current.icon}</div>
           <h2 className="font-creepy text-2xl sm:text-3xl md:text-4xl mb-1 break-words px-2" style={{ color: current.accent, textShadow: `0 0 30px ${current.accent}50` }}>{current.title}</h2>
           <div className="text-[10px] text-stone-600 font-ui uppercase tracking-[0.25em] mb-6">{current.subtitle}</div>
-          <div className="bg-black/70 border border-[#2a1414] rounded-xl p-6 mb-8 min-h-[100px] backdrop-blur-sm">
-            <p className="text-stone-300 leading-relaxed text-sm md:text-base">« {displayed}{!done && <span className="typewriter-cursor" />} »</p>
+          <div className="bg-black/70 border border-[#2a1414] rounded-xl p-6 mb-8 min-h-[230px] backdrop-blur-sm">
+            <p className="text-stone-300 leading-relaxed text-sm md:text-base min-h-[10rem]">« {displayed}{!done && <span className="typewriter-cursor" />} »</p>
           </div>
           <div className="flex justify-center gap-4">
             {step > 0 && <button onClick={() => setStep(s => s - 1)} className="font-ui text-sm text-stone-500 hover:text-stone-300 px-6 py-2.5 rounded-lg border border-stone-800 hover:border-stone-600 transition-colors">← Précédent</button>}
